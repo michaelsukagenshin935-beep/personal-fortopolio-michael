@@ -57,7 +57,7 @@ const Hero = ({ setShowForm }) => {
   }, [displayTitle, isDeletingTitle]);
 
   return (
-    <section id="home" className="scroll-m-20 bg-white py-20">
+    <section id="home" className="scroll-m-20 bg-[#dff1fc] py-20">
       <div className="container mx-auto px-6 lg:px-20 flex flex-col-reverse lg:flex-row items-center justify-between gap-14">
        
         <div className="max-w-xl text-center lg:text-left space-y-6">

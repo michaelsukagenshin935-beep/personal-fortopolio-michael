@@ -2,7 +2,7 @@ import heroImg from "../myphoto.jpg";
 
 export default function About() {
   return (
-    <section id="about" className="py-20 bg-[#dff1fc] scroll-m-20">
+    <section id="about" className="py-20 bg-gray-30 scroll-m-20">
       <div className="container mx-auto px-6 lg:px-20 flex flex-col lg:flex-row items-center gap-14">
 
         {/* LEFT TEXT */}
@@ -12,7 +12,7 @@ export default function About() {
           </h2>
 
           <p
-            className="text-sky-900 leading-relaxed text-base lg:text-lg animate-fadeSlide"
+            className="text-gray-900 leading-relaxed text-base lg:text-lg animate-fadeSlide"
             style={{ animationDelay: "0.2s" }}
           >
             Hello! My name is <span className="font-semibold">Michael</span>.
@@ -21,7 +21,7 @@ export default function About() {
           </p>
 
           <p
-            className="text-sky-900 leading-relaxed text-base lg:text-lg animate-fadeSlide"
+            className="text-gray-900 leading-relaxed text-base lg:text-lg animate-fadeSlide"
             style={{ animationDelay: "0.4s" }}
           >
             I enjoy learning new tools, experimenting with UI designs, and

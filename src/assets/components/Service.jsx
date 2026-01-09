@@ -20,7 +20,7 @@ const services = [
 
 const Service = () => {
   return (
-    <section id="service" className="py-20 bg-netral-900 text-gray-800 scroll-m-20">
+    <section id="service" className="py-20 bg-[#dff1fc] text-gray-800 scroll-m-20">
       <div className="container mx-auto px-6 lg:px-20">
         
         <h2 className="text-3xl lg:text-4xl font-bold text-center text-gray-900 mb-14">
