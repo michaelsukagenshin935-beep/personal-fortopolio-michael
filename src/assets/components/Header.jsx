@@ -6,7 +6,7 @@ const navlist = [
   { href: "#home", label: "Home" },
   { href: "#about", label: "About" },
   { href: "#service", label: "Service" },
-  { href: "#skill", label: "Skill" },
+  { href: "#skill", label: "Skill" }, 
   { href: "#contact", label: "Contact" },
 ];
 

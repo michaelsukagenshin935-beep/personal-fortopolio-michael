@@ -2,7 +2,7 @@ import React from "react";
 
 const GetStarted = ({ showForm, setShowForm }) => {
   return (
-    <section id="get-started" className="py-20 bg-sky-100 text-center">
+    <section id="get-started" className="py-20 bg-gray-860 text-center">
       <h1 className="text-4xl font-bold text-sky-800">Welcome to My Portfolio</h1>
       <p className="text-gray-700 mt-3 text-lg">Let's build something amazing!</p>
 
@@ -14,7 +14,7 @@ const GetStarted = ({ showForm, setShowForm }) => {
       </button>
 
       {showForm && (
-        <div className="mt-10 bg-white shadow-xl w-full max-w-md mx-auto p-6 rounded-xl">
+        <div className="mt-10 bg-sky-100 shadow-xl w-full max-w-md mx-auto p-6 rounded-xl">
           <h2 className="text-xl font-semibold text-sky-900 mb-4">Fill In Your Personal Data</h2>
 
           <form className="space-y-4">
